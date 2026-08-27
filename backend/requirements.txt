@@ -1,0 +1,12 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+sqlalchemy==2.0.35
+pydantic==2.9.2
+python-dotenv==1.0.1
+anthropic==0.34.2
+httpx==0.27.2
+psycopg2-binary==2.9.9
+
+# Optional — only needed if you switch on the live Google Trends provider.
+# Uninstalled by default so the app has zero external dependencies at demo time.
+# pytrends==4.9.2
